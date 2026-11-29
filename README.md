@@ -11,6 +11,12 @@ This project uses the Online Retail dataset to transform transactional data into
 - **Classification:** Predicts whether a customer is likely to make another purchase within 30 days.
 - **Clustering:** Segments customers based on purchasing behavior using K-Means.
 
+
+
+## Dashboard Preview
+
+![Customer Behavior and Sales Intelligence Dashboard](<screenshots/Screenshot%202026-11-29%20064539.png>)
+
 ## Technologies Used
 
 - Python
