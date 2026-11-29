@@ -17,6 +17,35 @@ This project uses the Online Retail dataset to transform transactional data into
 
 ![Customer Behavior and Sales Intelligence Dashboard](<screenshots/Screenshot%202026-11-29%20064539.png>)
 
+
+
+## Model Performance
+
+### 1. Customer Spending Prediction (Regression)
+
+Best Model: Random Forest Regressor
+
+| Metric    |  Score |
+| --------- | -----: |
+| MAE       | 379.26 |
+| RMSE      | 759.31 |
+| R² Score | 0.4391 |
+
+### 2. Repeat Purchase Prediction (Classification)
+
+Best Model: Random Forest Classifier
+
+| Metric    |  Score |
+| --------- | -----: |
+| Accuracy  | 68.80% |
+| Precision | 53.93% |
+| Recall    | 54.71% |
+| F1 Score  | 54.32% |
+
+### 3. Customer Segmentation (Clustering)
+
+Applied K-Means clustering to group customers based on purchasing behavior and RFM features.
+
 ## Technologies Used
 
 - Python
